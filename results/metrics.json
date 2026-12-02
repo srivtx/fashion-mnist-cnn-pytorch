@@ -1,0 +1,10 @@
+{
+  "test_accuracy_pct": 92.23,
+  "test_loss": 0.2073,
+  "best_val_accuracy_pct": 92.85,
+  "final_train_accuracy_pct": 92.82,
+  "trainable_parameters": 437226,
+  "epochs": 8,
+  "training_time_sec": 66.7,
+  "device": "Tesla T4"
+}
